@@ -4,8 +4,111 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body{
+    margin: 0px;
+    background-color: lightblue;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+header{
+    text-align: center;
+    background-color: rgb(24, 136, 20);
+    padding: 15px;
+    color: rgb(248, 252, 249);
+}
+header p{
+    color: black;
+}
+nav{
+    text-align: center;
+    background-color: black;
+    
+    padding: 5px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 05px;
+    margin: 10px;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 10px;
+    gap: 20px;
+}
+.section{
+    background-color: white;text-align: center;
+    padding: 30px;
+    border-radius: 30px;
+}
+img{
+    padding: 10px;
+    box-shadow: 10px 10px 7px gray;
+    border-radius: 40px;
+}
+.section h3{
+    font-style: italic;
+    font-size: 30px;
+}
+.section p{
+    text-align: center;
+
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+@media(min-width:600px){
+    .main{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media(min-width:900px){
+    .main{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+    </style>
 </head>
 <body>
+    <header>
+        <h1>Welcome to Responcive web design</h1>
+        <p>We have competed responsve web design for mobile,Tablet and desktop</p>
+
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Services</a>
+        <a href="">Cotact us</a>
+    </nav>
+    <div class="main">
+        <div class="section">
+            <img src="https://picsum.photos/id/237/200/300" alt="">
+            <h3>dog</h3>
+            <p>Dog is very cute🐶🐕‍🦺🐕</p>
+
+        </div>
+        <div class="section">
+            <img src="https://picsum.photos/seed/picsum/200/300" alt="">
+            <h3>Himalaya</h3>
+            <p>Get the same random image every time based on a seed to the start of the url</p>
+        </div>
+        <div class="section">
+            <img src="https://picsum.photos/200/300/?blur" alt="">
+            <h3>Animal</h3>
+            <p>You cansee this animal in bannerughatta forest</p>
+        </div>
+    </div>
+    <main>
+        <footer>@copy right college studentmade this project. address kLE
+            campous 1st year 2nd semister BCA students
+        </footer>
+    </main>
     
 </body>
 </html>
